@@ -1,6 +1,6 @@
 cask "rusttorrent" do
-  version "0.15.0"
-  sha256 "103cfc9cdf2af9ff8e32f67f36fac4c68dc41c2ae5e70b0991a49e407745c4de"
+  version "0.15.1"
+  sha256 "5b05d3b2cef9c181e973fd91ef4bdcf7a20297cd1199716863f3c494bea41c5b"
 
   url "https://github.com/manojknaikade/RustTorrent/releases/download/v#{version}/RustTorrent-#{version}-arm64.zip"
   name "RustTorrent"
